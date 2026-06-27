@@ -23,3 +23,8 @@ scripts/temp-*.xls
 # Secrets
 secrets/
 *.json.key
+
+# Added by Code-Manager — keep secrets out of git
+.env*.local
+*.pem
+*.key
